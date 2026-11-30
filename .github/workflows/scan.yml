@@ -62,7 +62,7 @@ jobs:
           cache-to: type=gha,scope=image,mode=max
 
       - name: Scan image packages (report)
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: languagetool:scan
           grype-version: ${{ env.GRYPE_VERSION }}
@@ -74,7 +74,7 @@ jobs:
           output-file: grype-image.sarif
 
       - name: Scan LanguageTool distribution (report)
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: languagetool:scan
           grype-version: ${{ env.GRYPE_VERSION }}
@@ -101,7 +101,7 @@ jobs:
           category: grype-languagetool
 
       - name: Fail on fixable HIGH or CRITICAL
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: languagetool:scan
           grype-version: ${{ env.GRYPE_VERSION }}
@@ -132,7 +132,7 @@ jobs:
         run: docker pull erikvl87/languagetool:latest
 
       - name: Scan image packages
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: erikvl87/languagetool:latest
           grype-version: ${{ env.GRYPE_VERSION }}
@@ -144,7 +144,7 @@ jobs:
           output-file: grype-published-image.sarif
 
       - name: Scan LanguageTool distribution
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: erikvl87/languagetool:latest
           grype-version: ${{ env.GRYPE_VERSION }}
