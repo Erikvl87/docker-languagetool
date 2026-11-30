@@ -5,7 +5,7 @@ ARG TARGETARCH
 # The build stage runs on the build machine's platform. LanguageTool is Java
 # bytecode, so one build serves the images for every target platform, and
 # arm64 images do not have to compile LanguageTool under emulation.
-FROM --platform=$BUILDPLATFORM debian:bookworm@sha256:268fb24c39bca92d326dd83ea3abebe4a3f7751c804ffef23bb6d857dd343ff8 AS build
+FROM --platform=$BUILDPLATFORM debian:bookworm@sha256:1d04200c2ece1d4d75a2a6f8e11ebce7d86a2ae28b34bb2c9cbb3ee9f4953e75 AS build
 
 ENV DEBIAN_FRONTEND=noninteractive
 
